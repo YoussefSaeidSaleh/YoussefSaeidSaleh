@@ -1,56 +1,54 @@
-## Delivery pipeline
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Youssef Saeid</h1>
 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=youssefsaeidsaleh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146128402%3Fu%3D1828a0c3576636234ca691faa083b2c5af83e6f8%26v%3D4" alt="youssefsaeidsaleh hero visual" />
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=youssefsaeidsaleh&theme=github-dark&mode=dark" alt="youssefsaeidsaleh's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=youssefsaeidsaleh&theme=nightowl&hide_border=true&cache_seconds=86400" alt="youssefsaeidsaleh's GitHub Streak"  />
 </p>
 
-**Youssef Saeid** · Frontend or full-stack engineer
-
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
-PUBLIC_REPOS = 31
-COMMUNITY   = 2 followers</code></pre>
-
-software developer
-
-## Uptime in motion
-
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=youssefsaeidsaleh&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=youssefsaeidsaleh&theme=github-dark" alt="youssefsaeidsaleh contribution activity" />
+  <img src="https://www.gitskins.com/api/section/stats?username=youssefsaeidsaleh&theme=github-dark&mode=dark" alt="Youssef Saeid's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=youssefsaeidsaleh&theme=github-dark&mode=dark" alt="youssefsaeidsaleh's Activity Graph" />
 </p>
 
-## Service signals
+## 🛠️ Languages & Tools
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=youssefsaeidsaleh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146128402%3Fu%3D1828a0c3576636234ca691faa083b2c5af83e6f8%26v%3D4" alt="youssefsaeidsaleh stats visual" />
-</p>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-<p><code>214 contributions</code> · <code>3 day streak</code></p>
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## Infrastructure shipped
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-- **[YC-Directory](https://github.com/YoussefSaeidSaleh/YC-Directory)** — Featured public work · ⭐ 0
-- **[Gaming-Boi](https://github.com/YoussefSaeidSaleh/Gaming-Boi)** — Featured public work · ⭐ 0
-- **[Full-Stack-Ecommerce-Nextjs-Strapi](https://github.com/YoussefSaeidSaleh/Full-Stack-Ecommerce-Nextjs-Strapi)** — this project  · ⭐ 0
-- **[Portfolio-Website](https://github.com/YoussefSaeidSaleh/Portfolio-Website)** — Featured public work · ⭐ 0
-- **[Ramadan-Loop](https://github.com/YoussefSaeidSaleh/Ramadan-Loop)** — Featured public work · ⭐ 0
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## Platform toolkit
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<p><code>youssefsaeidsaleh@github:~$ toolbox --list</code></p>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=youssefsaeidsaleh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146128402%3Fu%3D1828a0c3576636234ca691faa083b2c5af83e6f8%26v%3D4" alt="youssefsaeidsaleh stack visual" />
-</p>
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Youssef%20Saeid" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## Keep it moving
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=youssefsaeidsaleh&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F146128402%3Fu%3D1828a0c3576636234ca691faa083b2c5af83e6f8%26v%3D4" alt="youssefsaeidsaleh social visual" />
-</p>
+<div align="center">
+  <!---->
+</div>
 
-<a href="https://github.com/youssefsaeidsaleh">GitHub</a>
+<p align="center"><sub>Youssef Saeid</sub></p>
 
-<p align="center"><sub>Youssef Saeid · DevOps profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Youssef Saeid · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
